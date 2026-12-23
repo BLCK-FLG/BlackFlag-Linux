@@ -10,11 +10,11 @@ A Fedora-based Linux distro that aims to make managing decentralized files and d
 
 ## What's planned
 
-- **Mod manager:** install and organize game mods, with support for non-Steam games(specifically ones that don't work on r2ModMan)
+- **Mod manager:** install and organize game mods, with support for non-Steam games
 - **Game manager:** one library for the games you already have
 - **Custom browser:** styled to match the rest of the system
 - **Customization tab:** built into both the mod manager and the game manager
-- **Decentralized file tools:** peer-to-peer and download management
+- **Decentralized file tools:** a built-in torrent app for downloading and sharing files directly between users, with no central server
 - **Blackflag look:** black and white, with ASCII lettering and the skull logo in fastfetch
 
 ## Roadmap
@@ -23,7 +23,7 @@ A Fedora-based Linux distro that aims to make managing decentralized files and d
 - [ ] Build a first bootable ISO
 - [ ] Apply the Blackflag theme
 - [ ] Add the mod manager and game manager
-- [ ] Add the browser
+- [ ] Add the browser and torrent app
 - [ ] Publish a public test release
 
 ## Contributing
