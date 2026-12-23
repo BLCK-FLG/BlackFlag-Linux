@@ -10,7 +10,7 @@ A Fedora-based Linux distro that aims to make managing decentralized files and d
 
 ## What's planned
 
-- **Mod manager:** install and organize game mods, with support for non-Steam games
+- **Mod manager:** install and organize game mods, with support for non-Steam games(specifically ones that don't work on r2ModMan)
 - **Game manager:** one library for the games you already have
 - **Custom browser:** styled to match the rest of the system
 - **Customization tab:** built into both the mod manager and the game manager
