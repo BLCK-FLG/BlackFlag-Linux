@@ -1,50 +1,23 @@
-# Copyright Compliance and DMCA Legal Position
+# Legal
 
-**Project:** Blackflag  
-**Jurisdiction:** United States  
-**Applicable Law:** Digital Millennium Copyright Act (17 U.S.C. §512), Copyright Act (17 U.S.C. §§106 and 501)
+Blackflag is a general-purpose operating system. It is not intended for copyright infringement, and the project does not include, host or link to pirated content.
 
-### 1. Purpose and Nature of the Software
+## Your responsibility
 
-Blackflag is a Linux-based operating system designed to provide users with a customizable computing environment featuring decentralized file distribution, digital media management, software compatibility, and game library management.
+Tools such as peer-to-peer clients, download managers and game launchers have many lawful uses, including sharing open-source software, public-domain works and content you have permission to share. You are responsible for following the law and the license terms of anything you download, use or share.
 
-The operating system incorporates general-purpose software utilities, including peer-to-peer networking clients, download managers, game launchers, compatibility layers, and file management applications.
+## Licenses
 
-These technologies support lawful uses, including distributing open-source software, public-domain materials, independently developed games, and content authorized by copyright holders.
+Blackflag's own code is licensed under [GPL-3.0](LICENSE). Other software shipped with Blackflag remains under its own license, and all trademarks belong to their owners.
 
-### 2. Copyright Ownership and Distribution
+## Copyright concerns
 
-Blackflag does not claim ownership of third-party copyrighted materials.
+If you believe something in this project infringes your copyright, [open an issue](https://github.com/BLCK-FLG/BlackFlag-Linux/issues) that includes:
 
-All third-party software and content distributed through official project repositories must be appropriately licensed or otherwise authorized for distribution.
+- what the copyrighted work is
+- a link to the material in this project
+- whether you own the work or represent the owner
 
-The project does not grant users permission to reproduce, distribute, or publicly perform copyrighted works without authorization.
+Issues are public, so please leave out private information. We will review each report and remove material that infringes.
 
-### 3. Technology and Non-Infringing Uses
-
-Blackflag recognizes the principles discussed in *Sony Corp. of America v. Universal City Studios, Inc.*, 464 U.S. 417 (1984), concerning technologies capable of substantial non-infringing uses.
-
-The availability of file-sharing, downloading, and game-management functionality does not independently establish that the software is intended for copyright infringement.
-
-### 4. Copyright Complaints and DMCA Procedures
-
-Blackflag will establish procedures for receiving and responding to legally sufficient copyright infringement notices under 17 U.S.C. §512, where applicable.
-
-If the project operates qualifying online services, it will comply with applicable statutory requirements, including designated-agent registration, notice processing, and appropriate responses to infringement allegations.
-
-### 5. No Blanket Copyright Authorization
-
-Nothing in this statement is intended to authorize unauthorized reproduction, distribution, or acquisition of copyrighted materials.
-
-Users remain responsible for complying with applicable copyright laws and licensing restrictions.
-
-### 6. Legal Interpretation
-
-Blackflag recognizes that its legal obligations depend on its technical capabilities, distribution practices, marketing, business conduct, and relationship with third-party copyrighted materials.
-
-This document describes the project's copyright compliance position and does not constitute a determination of immunity, certification, or exemption under the DMCA.
-
-**Issued by:** Blackflag Development Team  
-**Date:** December 23, 2026
-
-**Document Status:** Copyright Compliance Statement
+_Last updated: December 23, 2026_

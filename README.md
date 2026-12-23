@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="logo.jpg" >
+  <img src="logo.jpg" alt="Blackflag: ASCII skull logo with the words I love decentralization">
 </p>
 
 # Blackflag
@@ -33,6 +32,6 @@ Ideas, bug reports and help are welcome. Open an issue to start a conversation.
 
 ## License and legal
 
-Blackflag is licensed under [GPL-3.0](LICENSE). The project's copyright and DMCA position is in [LEGAL.md](LEGAL.md).
+Blackflag is licensed under [GPL-3.0](LICENSE). See [LEGAL.md](LEGAL.md) for copyright information and how to report a concern.
 
 Blackflag is an independent project. It is not affiliated with or endorsed by the Fedora Project or Red Hat.
