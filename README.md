@@ -1,53 +1,38 @@
-# BlackFlag-Linux
-New Linux distro that aims to make managing decentralized files and digital media easier.
-DMCA:
-# Copyright Compliance and DMCA Legal Position
 
-**Project:** BlackFlag Linux  
-**Jurisdiction:** United States  
-**Applicable Law:** Digital Millennium Copyright Act (17 U.S.C. §512), Copyright Act (17 U.S.C. §§106 and 501)
+<p align="center">
+  <img src="logo.jpg" >
+</p>
 
-### 1. Purpose and Nature of the Software
+# Blackflag
 
-BlackFlag Linux is a Linux-based operating system designed to provide users with a customizable computing environment featuring decentralized file distribution, digital media management, software compatibility, and game library management.
+A Fedora-based Linux distro that aims to make managing decentralized files and digital media easier. Pirate themed, monochrome, and full of ASCII.
 
-The operating system incorporates general-purpose software utilities, including peer-to-peer networking clients, download managers, game launchers, compatibility layers, and file management applications.
+> **Status: early development.** There is no ISO to download yet. Everything below is planned and may change.
 
-These technologies support lawful uses, including distributing open-source software, public-domain materials, independently developed games, and content authorized by copyright holders.
+## What's planned
 
-### 2. Copyright Ownership and Distribution
+- **Mod manager:** install and organize game mods, with support for non-Steam games
+- **Game manager:** one library for the games you already have
+- **Custom browser:** styled to match the rest of the system
+- **Customization tab:** built into both the mod manager and the game manager
+- **Decentralized file tools:** peer-to-peer and download management
+- **Blackflag look:** black and white, with ASCII lettering and the skull logo in fastfetch
 
-BlackFlag Linux does not claim ownership of third-party copyrighted materials.
+## Roadmap
 
-All third-party software and content distributed through official project repositories must be appropriately licensed or otherwise authorized for distribution.
+- [x] Name and logo
+- [ ] Build a first bootable ISO
+- [ ] Apply the Blackflag theme
+- [ ] Add the mod manager and game manager
+- [ ] Add the browser
+- [ ] Publish a public test release
 
-The project does not grant users permission to reproduce, distribute, or publicly perform copyrighted works without authorization.
+## Contributing
 
-### 3. Technology and Non-Infringing Uses
+Ideas, bug reports and help are welcome. Open an issue to start a conversation.
 
-BlackFlag Linux recognizes the principles discussed in *Sony Corp. of America v. Universal City Studios, Inc.*, 464 U.S. 417 (1984), concerning technologies capable of substantial non-infringing uses.
+## License and legal
 
-The availability of file-sharing, downloading, and game-management functionality does not independently establish that the software is intended for copyright infringement.
+Blackflag is licensed under [GPL-3.0](LICENSE). The project's copyright and DMCA position is in [LEGAL.md](LEGAL.md).
 
-### 4. Copyright Complaints and DMCA Procedures
-
-BlackFlag Linux will establish procedures for receiving and responding to legally sufficient copyright infringement notices under 17 U.S.C. §512, where applicable.
-
-If the project operates qualifying online services, it will comply with applicable statutory requirements, including designated-agent registration, notice processing, and appropriate responses to infringement allegations.
-
-### 5. No Blanket Copyright Authorization
-
-Nothing in this statement is intended to authorize unauthorized reproduction, distribution, or acquisition of copyrighted materials.
-
-Users remain responsible for complying with applicable copyright laws and licensing restrictions.
-
-### 6. Legal Interpretation
-
-BlackFlag Linux recognizes that its legal obligations depend on its technical capabilities, distribution practices, marketing, business conduct, and relationship with third-party copyrighted materials.
-
-This document describes the project's copyright compliance position and does not constitute a determination of immunity, certification, or exemption under the DMCA.
-
-**Issued by:** BlackFlag Linux Development Team  
-**Date:** December 23, 2026
-
-**Document Status:** Copyright Compliance Statement
+Blackflag is an independent project. It is not affiliated with or endorsed by the Fedora Project or Red Hat.
